@@ -41,6 +41,18 @@ More projects coming soon!
 
 ---
 
+---
+
+## 🚀 Featured Projects
+
+### 1. AI Question & Answer Generator
+- Built an AI-powered application to generate answers from uploaded PDF documents.
+- Tech Stack: React.js, Node.js, Express.js, Hugging Face, Groq API.
+
+### 2. Furniture E-commerce Website
+- Developed an e-commerce application with product browsing, cart and wishlist functionality.
+- Tech Stack: React.js, Next.js, Node.js, Express.js, MongoDB, Redux.
+
 ## 📊 GitHub Stats
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=sumayya-nousheen&show_icons=true&theme=radical)
