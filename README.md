@@ -28,13 +28,7 @@ I'm a passionate Frontend Developer and Full Stack Development graduate from WsC
 - Bootstrap
 - Git & GitHub
 
----
 
-
-- LinkedIn: [My LinkedIn](https://linkedin.com/in/sumayya-nousheen-59003634a)
-- GitHub: [My GitHub](https://github.com/sumayya-nousheen)
-
----
 
 ---
 
