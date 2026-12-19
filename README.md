@@ -49,6 +49,18 @@ More projects coming soon!
 - AI-powered application to generate answers from uploaded PDF documents.
 - Tech Stack: React.js, Node.js, Express.js, Hugging Face, Groq API.
 
+---
+
+## 📫 Connect With Me
+
+- 💼 LinkedIn: [Sumayya Nousheen](https://linkedin.com/in/sumayya-nousheen-59003634a)
+- 🐙 GitHub: [sumayya-nousheen](https://github.com/sumayya-nousheen)
+- 📧 Email: sumayyanousheen2066961@gmail.com
+
+---
+
+⭐ Thank you for visiting my profile!
+
 ### 2. [Furniture E-commerce Website](https://github.com/sumayya-nousheen/furniture-ecommerce-project)
 - E-commerce application with product browsing, cart and wishlist functionality.
 - Tech Stack: React.js, Next.js, Node.js, Express.js, MongoDB, Redux.
