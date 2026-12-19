@@ -1,0 +1,38 @@
+# Hi, I'm Sumayya Nousheen 👋
+
+### Frontend Developer | React.js Developer
+
+I'm a passionate Frontend Developer and Full Stack Development graduate from WsCube Tech.
+
+- 🎓 Master's Degree in Mathematics
+- 💻 Skilled in HTML, CSS, JavaScript, React.js, Next.js
+- 🎨 Familiar with Tailwind CSS and Bootstrap
+- 🤖 Built an AI-based Question and Answer Generator
+- 🌱 Currently improving my frontend development skills
+- 🎯 Looking for an opportunity as a Frontend Developer
+
+---
+
+## 🛠️ Technical Skills
+
+- HTML5
+- CSS3
+- JavaScript
+- React.js
+- Next.js
+- Tailwind CSS
+- Bootstrap
+- Git & GitHub
+
+---
+
+## 📂 Featured Projects
+
+More projects coming soon!
+
+---
+
+## 📫 Connect With Me
+
+- LinkedIn: [My LinkedIn](https://linkedin.com/in/sumayya-nousheen-59003634a)
+- GitHub: [My GitHub](https://github.com/sumayya-nousheen)
