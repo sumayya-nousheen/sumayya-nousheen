@@ -12,10 +12,12 @@ I'm a passionate Frontend Developer and Full Stack Development graduate from WsC
 - 🎯 Looking for an opportunity as a Frontend Developer
 
 ---
-
+## 🛠️ Technical Skills
 <p align="left">
   <img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind,bootstrap,git,github,vscode" />
 </p>
+
+
 
 - HTML5
 - CSS3
