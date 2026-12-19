@@ -38,3 +38,11 @@ More projects coming soon!
 
 - LinkedIn: [My LinkedIn](https://linkedin.com/in/sumayya-nousheen-59003634a)
 - GitHub: [My GitHub](https://github.com/sumayya-nousheen)
+
+---
+
+## 📊 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=sumayya-nousheen&show_icons=true&theme=radical)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sumayya-nousheen&layout=compact&theme=radical)
